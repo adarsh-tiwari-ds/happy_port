@@ -8,7 +8,7 @@ export const profile = {
   fullName: 'Adarsh Tiwari',
   wordmark: 'ADARSH.',
   monogram: 'AT',
-  photoUrl: '/profile.jpeg',
+  photoUrl: '/adarsh%20photo%20for%20portfolio.png',
   headline: 'Aspiring Data Scientist',
   tagline:
     'Exploring data, learning Python and SQL, and building my foundation in Data Science.',
